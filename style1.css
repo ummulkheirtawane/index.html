@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(139, 99, 105);
+
+}
+h1{
+    color: rgb(188, 177, 188);
+    background-color: rgb(143, 139, 139);
+    font-style: italic;
+}
+h2{
+    color: rgb(188, 177, 188);
+    background-color: rgb(104, 104, 104);
+    font-style: oblique;
+}
+i{
+color:rgb(87, 20, 31);
+}
+table{
+    color: rgb(86, 62, 62);
+}
+h5{
+    color:rgb(114, 1, 1);
+}
+p{
+    color: rgb(135, 34, 51);
+}
+ .footer {
+    background-color: black;
+    text-align: center;
+    padding: 200px;
+    color: white;
+ }

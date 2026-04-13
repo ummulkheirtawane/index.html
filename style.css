@@ -1,0 +1,28 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: antiquewhite;
+    margin: 0%;
+    
+
+
+}
+h1{
+    color: black;
+    font-size: medium;
+
+}
+p{
+    color: beige;
+    font-size: 5px;
+    
+}
+
+table{
+    color: brown;
+    font-size: small;
+}
+div{
+    color: brown;
+    font-size: medium;
+    border: 1 color(srgb red green blue);
+}
